@@ -1,0 +1,247 @@
+\documentclass[letterpaper,10pt]{article}
+
+% Dependencies
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{bookmark}
+\usepackage{lastpage}
+
+% Serif Font
+\usepackage{CormorantGaramond}
+\usepackage{charter}
+
+% Colors
+\usepackage{xcolor}
+\definecolor{accentTitle}{HTML}{0e6e55}
+\definecolor{accentText}{HTML}{0e6e55}
+\definecolor{accentLine}{HTML}{a16f0b}
+
+% Misc. Options
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\urlstyle{same}
+
+% Adjust Margins
+\addtolength{\oddsidemargin}{-0.7in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.4in}
+
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\setlength{\tabcolsep}{0pt}
+\setlength{\footskip}{3.7pt}
+\raggedbottom
+\raggedright
+
+% ATS Readability
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+%-----------------%
+% Custom Commands %
+%-----------------%
+
+\newcommand{\documentTitle}[2]{
+  \begin{center}
+    {\Huge\color{accentTitle} #1}
+    \vspace{8pt}
+
+    {\color{accentLine} \hrule}
+    \vspace{3pt}
+    \footnotesize{#2}
+    \vspace{3pt}
+    {\color{accentLine} \hrule}
+  \end{center}
+}
+
+\newcommand{\documentFooter}[1]{
+  \setlength{\footskip}{10.25pt}
+  \fancyfoot[C]{\footnotesize #1}
+}
+
+\newcommand{\numberedPages}{
+  \documentFooter{\thepage/\pageref{LastPage}}
+}
+
+\titleformat{\section}{
+  \vspace{-5pt}
+  \color{accentText}
+  \raggedright\large\bfseries
+}{}{0em}{}[\color{accentLine}\titlerule]
+
+\newcommand{\tinysection}[1]{
+  \phantomsection
+  \addcontentsline{toc}{section}{#1}
+  {\large{\bfseries\color{accentText}#1} {\color{accentLine} |}}
+}
+
+\newcommand{\heading}[2]{
+  \hspace{10pt}#1\hfill#2\\
+}
+
+\newcommand{\headingBf}[2]{
+  \heading{\textbf{#1}}{\textbf{#2}}
+}
+
+\newcommand{\headingIt}[2]{
+  \heading{\textit{#1}}{\textit{#2}}
+}
+
+\newenvironment{resume_list}{
+  \vspace{-7pt}
+  \begin{itemize}[itemsep=-2px, parsep=1pt, leftmargin=30pt]
+}{
+  \end{itemize}
+}
+
+\renewcommand\labelitemi{--}
+
+\numberedPages
+
+\begin{document}
+
+  %---------%
+  % Heading %
+  %---------%
+
+  \documentTitle{Rupesh Kumar}{
+    \href{tel:918814054933}{
+      \raisebox{-0.05\height}\faPhone\ +91 88140 54933} ~|~
+    \href{mailto:rupeshkumarkosliyarupesh@gmail.com}{
+      \raisebox{-0.15\height}\faEnvelope\ rupeshkumarkosliyarupesh@gmail.com} ~|~
+    \href{https://www.linkedin.com/in/rupesh-kumar-5248b0262/}{
+      \raisebox{-0.15\height}\faLinkedin\ linkedin.com/in/rupesh-kumar-5248b0262} ~|~
+    \href{https://github.com/rupeshhkumarr}{
+      \raisebox{-0.15\height}\faGithub\ github.com/rupeshhkumarr}
+  }
+
+  \vspace{4pt}
+
+  %---------%
+  % Summary %
+  %---------%
+
+  \tinysection{Summary}
+  Results-driven Computer Science graduate with hands-on experience in data analytics, SQL development, Python-based AI pipelines, and business intelligence. Proficient in building end-to-end data solutions using Power BI, LangChain, RAG architectures, and Generative AI tools. Proven ability to extract actionable insights from large datasets and collaborate cross-functionally to align technical deliverables with business goals.
+
+  \vspace{6pt}
+
+  %--------%
+  % Skills %
+  %--------%
+
+  \section{Technical Skills}
+
+  \vspace{4pt}
+  \begin{itemize}[itemsep=1px, parsep=1pt, leftmargin=20pt]
+    \item \textbf{Programming Languages:} Python, SQL, C/C++, HTML, CSS, TypeScript
+    \item \textbf{AI / GenAI:} LangChain, Retrieval-Augmented Generation (RAG), Generative AI, Agentic AI, OpenAI API
+    \item \textbf{Data \& Analytics:} Microsoft Power BI, DAX, Pandas, NumPy, Data Visualization, ETL Pipelines
+    \item \textbf{Backend \& APIs:} FastAPI, RESTful APIs, Uvicorn, Git, Agile/Scrum
+    \item \textbf{Databases \& Tools:} MySQL Workbench, VS Code, MS Excel, Microsoft PowerPoint
+    \item \textbf{Concepts:} DBMS, Operating Systems, OOP, Cloud Fundamentals
+    \item \textbf{Soft Skills:} Communication, Teamwork, Leadership, Critical Thinking, Adaptability
+  \end{itemize}
+
+  %------------%
+  % Experience %
+  %------------%
+
+  \section{Experience}
+
+  \headingBf{Seldom India Technologies}{Jul 2024 -- Aug 2024}
+  \headingIt{Data Analyst Intern}{Jaipur, Rajasthan}
+  \begin{resume_list}
+    \item Analyzed large datasets using Excel, SQL, and Python to uncover business trends and deliver actionable insights that supported management decision-making.
+    \item Cleaned and transformed raw data using Python (Pandas, NumPy) and SQL, improving data accuracy and consistency across reporting pipelines.
+    \item Designed and presented interactive Power BI dashboards to visualize KPIs and performance metrics for senior stakeholders.
+    \item Collaborated with cross-functional teams to identify data quality issues and propose corrective measures, reducing reporting errors by streamlining data ingestion workflows.
+  \end{resume_list}
+
+  \vspace{4pt}
+
+  \headingBf{Zeetron Pvt. Ltd.}{Jul 2023 -- Aug 2023}
+  \headingIt{Python Developer Intern}{Remote}
+  \begin{resume_list}
+    \item Developed and maintained backend ETL components using Python, automating data extraction, transformation, and loading workflows.
+    \item Integrated Python applications with SQL databases, optimized query performance, and validated data integrity across modules.
+    \item Participated in Agile sprint planning and reviews; used Git for version control in a collaborative team environment.
+    \item Gained practical experience in debugging, unit testing, and deploying Python applications in a production-like setting.
+  \end{resume_list}
+
+  %-----------%
+  % Education %
+  %-----------%
+
+  \section{Education}
+
+  \headingBf{Poornima College of Engineering, Jaipur}{}
+  \headingIt{Bachelor of Technology in Computer Science \& Engineering}{2022 -- 2026}
+  \headingIt{CGPA: 7.2 / 10.0}{}
+
+  \vspace{4pt}
+  \headingBf{Vivekanand Senior Secondary School}{}
+  \headingIt{Class XII (CBSE)}{2021 -- 2022}
+  \headingIt{Percentage: 68.4\%}{}
+
+  %-----------%
+  % Projects  %
+  %-----------%
+
+  \section{Projects}
+
+  \headingBf{Social Media Finder -- Curator AI}{\href{https://github.com/himashu-LFM/Social_Media_Finder}{\faGithub\ GitHub} ~|~ \href{https://social-media-finder-ten.vercel.app}{Live Demo}}
+  \headingIt{Tech Stack: Python, FastAPI, Next.js, TypeScript, OpenAI API, Serper API, Pandas}{}
+  \begin{resume_list}
+    \item Built a full-stack AI-powered pipeline that automatically discovers and maps social media profiles for contacts imported from an Excel file, eliminating hours of manual research.
+    \item Designed a FastAPI backend that integrates the OpenAI API and Serper search API to intelligently query, extract, and validate social media handles across multiple platforms.
+    \item Developed a Next.js + TypeScript frontend with file upload, real-time result streaming, and export functionality; deployed on Vercel with the backend hosted on Render.
+    \item Implemented a clean REST API architecture with CORS handling and environment-based configuration, supporting seamless integration with external tools.
+  \end{resume_list}
+
+  \vspace{4pt}
+
+  \headingBf{E-Commerce Sales Analysis Dashboard}{Jan 2025}
+  \headingIt{Tech Stack: Python, Pandas, NumPy, SQL, Microsoft Power BI}{}
+  \begin{resume_list}
+    \item Built a dynamic Power BI dashboard to analyze e-commerce sales data across multiple regions and product categories, enabling granular business performance analysis.
+    \item Implemented interactive slicers and filters (Year, Category, Brand, Sub-category) to allow drill-down exploration of KPIs including Revenue (3M), Sales (1.88M), Average Sales, Product Count, and Discount rates.
+    \item Used Python and SQL for data cleaning, transformation, and modeling prior to loading into Power BI for visualization.
+  \end{resume_list}
+
+  \vspace{4pt}
+
+  \headingBf{International Trips Report Analysis Dashboard}{Sep 2024}
+  \headingIt{Tech Stack: Python, Pandas, NumPy, SQL, Microsoft Power BI, DAX}{}
+  \begin{resume_list}
+    \item Designed a comprehensive Power BI dashboard to analyze international logistics and transportation data, surfacing insights on revenue, shipping costs, mileage, and profit margins.
+    \item Leveraged DAX formulas and calculated columns to transform raw trip data into structured, actionable KPIs for operational decision-making.
+    \item Automated data ingestion and preparation using Python (Pandas) and SQL, reducing manual reporting time and improving data refresh reliability.
+  \end{resume_list}
+
+  %-----------%
+  % Certifications %
+  %-----------%
+
+  \section{Certifications \& Achievements}
+
+  \vspace{4pt}
+  \begin{itemize}[itemsep=1px, parsep=2pt, leftmargin=20pt]
+    \item \textbf{HackerRank:} SQL (Certified)
+    \item \textbf{Great Learning:} Data Analytics, Python for Data Science
+    \item \textbf{Simplilearn:} JavaScript Fundamentals, SQL for Data Analysis
+    \item \textbf{Coursera:} Microsoft Power BI -- Data Analyst
+    \item \textbf{Hackathon:} Build with India -- Participant \& Contributor
+  \end{itemize}
+
+\end{document}
